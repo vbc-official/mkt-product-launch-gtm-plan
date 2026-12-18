@@ -1,0 +1,17 @@
+{
+  "name": "mkt-product-launch-gtm-plan",
+  "displayName": "Lập kế hoạch truyền thông ra mắt sản phẩm mới (Go-To-Market)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mkt-product-launch-gtm-plan",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Lập kế hoạch truyền thông ra mắt sản phẩm mới (Go-To-Market) - Thiết kế kế hoạch truyền thông và tiếp thị ra mắt sản phẩm/dịch vụ mới (GTM Launch Plan) | AI Skill SEO & Thương hiệu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill mkt-product-launch-gtm-plan cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho mkt-product-launch-gtm-plan"
+  ]
+}
